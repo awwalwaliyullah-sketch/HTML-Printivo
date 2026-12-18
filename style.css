@@ -293,21 +293,18 @@ body{
     border: 0.1px solid grey;
     display: block;
     cursor: pointer;
-    z-index: 10;
     box-shadow:0px 7px 13px #0f0f0f;
     background-color: #FFFF;
 }
 
 .grid-box{
     margin: auto;
-    z-index: 10;
 }
 
 .printivo-img{
     margin: auto;
     height:220px;
     width:290px;
-    z-index: 5;
 }
 
 .printivo-img:hover{
@@ -316,7 +313,6 @@ body{
     margin: auto;
     height:230px;
     width:290px;
-    z-index: 1;
 }
 
 .grid-text{
@@ -590,3 +586,4 @@ body{
     border-radius: 8px 8px 0px 0px;
 
 }
+
